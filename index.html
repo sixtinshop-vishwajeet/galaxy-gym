@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GALAXY GYM Ghazipur - Join us for weight training, CrossFit, aerobics, yoga, Zumba and personal training.">
+<title>GALAXY GYM | Transform Your Body | Ghazipur</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#090909;color:#fff;font-family:Montserrat,sans-serif;overflow-x:hidden}
+:root{--yellow:#f5e500;--black:#090909;--gray:#171717}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1200px;margin:auto}
+header{height:85px;display:flex;align-items:center;position:fixed;top:0;width:100%;z-index:99;background:#080808ed;backdrop-filter:blur(12px);border-bottom:1px solid #252525}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Barlow Condensed';font-weight:900;font-size:36px;color:var(--yellow);letter-spacing:2px;font-style:italic}
+.logo span{color:white}
+.navlinks{display:flex;gap:28px;align-items:center;font-size:12px;font-weight:700;text-transform:uppercase}
+.navlinks a:hover{color:var(--yellow)}
+.btn{display:inline-block;background:var(--yellow);color:#000;padding:15px 25px;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:1px;transition:.3s}
+.btn:hover{background:white;transform:translateY(-4px)}
+.hero{min-height:100vh;display:flex;align-items:center;background:linear-gradient(90deg,#000 0%,#000c 40%,#0003 100%),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=90') center/cover}
+.hero-content{padding-top:90px;max-width:700px;animation:up 1s ease}
+.tag{color:var(--yellow);font-size:12px;font-weight:800;letter-spacing:4px;margin-bottom:20px}
+h1{font-family:'Barlow Condensed';font-size:clamp(65px,10vw,125px);line-height:.85;font-weight:900;text-transform:uppercase}
+h1 span{color:var(--yellow)}
+.hero p{color:#bbb;line-height:1.8;font-size:14px;max-width:480px;margin:28px 0}
+.hero-buttons{display:flex;gap:15px;flex-wrap:wrap}
+.outline{border:1px solid white;padding:15px 25px;font-size:12px;font-weight:800}
+section{padding:100px 0}
+.section-title{text-align:center;margin-bottom:55px}
+.section-title small{color:var(--yellow);font-size:12px;font-weight:800;letter-spacing:4px}
+.section-title h2{font-family:'Barlow Condensed';font-size:55px;text-transform:uppercase;margin-top:10px}
+.section-title h2 span{color:var(--yellow)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-img{height:480px;overflow:hidden}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about-text h2{font-family:'Barlow Condensed';font-size:55px;line-height:1.05;margin:15px 0}
+.about-text h2 span{color:var(--yellow)}
+.about-text p{color:#aaa;font-size:14px;line-height:2;margin-bottom:25px}
+.stats{display:flex;gap:35px;margin:30px 0}
+.stat strong{display:block;font-family:'Barlow Condensed';font-size:40px;color:var(--yellow)}
+.stat small{color:#aaa;font-size:10px;text-transform:uppercase}
+.services{background:#111}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service-card{background:#1a1a1a;overflow:hidden;transition:.4s;border-bottom:3px solid transparent}
+.service-card:hover{transform:translateY(-10px);border-color:var(--yellow)}
+.service-card img{width:100%;height:220px;object-fit:cover;filter:brightness(.8);transition:.4s}
+.service-card:hover img{filter:brightness(1);transform:scale(1.03)}
+.service-card div{padding:25px}
+.service-card h3{font-family:'Barlow Condensed';font-size:27px;text-transform:uppercase;color:var(--yellow)}
+.service-card p{font-size:12px;line-height:1.8;color:#aaa;margin-top:10px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gallery-grid img{width:100%;height:250px;object-fit:cover;transition:.4s}
+.gallery-grid img:hover{filter:brightness(.7);transform:scale(.98)}
+.join{background:linear-gradient(90deg,#000d,#0008),url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1800&q=90') center/cover;text-align:center}
+.join h2{font-family:'Barlow Condensed';font-size:clamp(50px,8vw,90px);text-transform:uppercase}
+.join h2 span{color:var(--yellow)}
+.join p{color:#ccc;margin:20px 0 30px}
+.review{background:#111}
+.review-card{max-width:650px;margin:auto;background:#1b1b1b;padding:40px;text-align:center;border:1px solid #333}
+.stars{color:var(--yellow);font-size:25px;letter-spacing:5px}
+.review-card h3{font-size:48px;margin:10px}
+.review-card p{color:#aaa;font-size:13px;line-height:2}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{background:#171717;padding:35px}
+.hours h3{font-family:'Barlow Condensed';font-size:30px;color:var(--yellow);margin-bottom:20px}
+.day{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #333;font-size:12px}
+.day span:last-child{text-align:right;color:#ccc}
+.map{width:100%;height:380px;border:0;filter:grayscale(1) invert(.9) contrast(.9)}
+.contact{background:#111}
+.contact-info{text-align:center}
+.contact-info p{color:#aaa;font-size:13px;line-height:2;margin:15px}
+footer{background:#050505;padding:45px 0;text-align:center;border-top:1px solid #222}
+footer p{font-size:11px;color:#777;margin-top:15px}
+footer .logo{font-size:40px}
+.whatsapp{position:fixed;right:22px;bottom:22px;background:#20c767;color:white;padding:16px 22px;border-radius:50px;font-size:12px;font-weight:800;z-index:100;box-shadow:0 5px 25px #0008}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:768px){
+.navlinks{display:none}
+.hero{min-height:90vh}
+.about-grid,.hours-grid{grid-template-columns:1fr}
+.about-img{height:350px}
+.service-grid{grid-template-columns:1fr 1fr}
+.gallery-grid{grid-template-columns:1fr 1fr}
+.section-title h2{font-size:43px}
+.stats{gap:20px}
+}
+@media(max-width:480px){
+.service-grid{grid-template-columns:1fr}
+.gallery-grid img{height:160px}
+.hero-content{padding-top:100px}
+.hours{padding:22px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+<a href="#" class="logo">GALAXY<span> GYM.</span></a>
+<nav class="navlinks">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#hours">Timings</a>
+<a href="#contact">Contact</a>
+</nav>
+<a href="#contact" class="btn">Join Now</a>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+<div class="tag">WELCOME TO GALAXY GYM</div>
+<h1>BUILD YOUR<br><span>BODY.</span><br>BUILD YOUR<br>LEGACY.</h1>
+<p>Your fitness journey starts here. Train harder, become stronger and achieve your fitness goals with GALAXY GYM.</p>
+<div class="hero-buttons">
+<a href="#contact" class="btn">JOIN OUR GYM</a>
+<a href="#services" class="outline">EXPLORE SERVICES</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container about-grid">
+<div class="about-img">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85" alt="Galaxy Gym fitness training">
+</div>
+<div class="about-text">
+<div class="tag">ABOUT OUR GYM</div>
+<h2>YOUR FITNESS.<br><span>OUR PASSION.</span></h2>
+<p>Welcome to GALAXY GYM, your fitness destination in Ghazipur. We believe in building strength, confidence and a healthier lifestyle. Whether you are a beginner or an experienced athlete, our fitness services help you work towards your goals.</p>
+<div class="stats">
+<div class="stat"><strong>4.9★</strong><small>Google Rating</small></div>
+<div class="stat"><strong>103+</strong><small>Reviews</small></div>
+</div>
+<a href="#contact" class="btn">GET STARTED</a>
+</div>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="container">
+<div class="section-title">
+<small>WHAT WE OFFER</small>
+<h2>OUR <span>SERVICES</span></h2>
+</div>
+<div class="service-grid">
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=80" alt="Weight training">
+<div><h3>Weight Training</h3><p>Build muscle, improve strength and transform your body.</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=700&q=80" alt="Crossfit">
+<div><h3>CrossFit</h3><p>Challenge your limits with dynamic fitness training.</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="Aerobics">
+<div><h3>Aerobics</h3><p>Improve stamina and enjoy energetic workouts.</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=80" alt="Yoga">
+<div><h3>Yoga Classes</h3><p>Balance your mind and body with yoga.</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80" alt="Personal training">
+<div><h3>Personal Training</h3><p>Work towards your goals with focused guidance.</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="Zumba">
+<div><h3>Zumba & Cycling</h3><p>Enjoy fun and energetic fitness sessions.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="container">
+<div class="section-title">
+<small>INSIDE GALAXY GYM</small>
+<h2>FITNESS <span>GALLERY</span></h2>
+</div>
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Gym interior">
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=600&q=80" alt="Gym workout">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80" alt="Fitness training">
+<img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=600&q=80" alt="Strength workout">
+<img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80" alt="Yoga training">
+<img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=80" alt="Fitness exercise">
+</div>
+</div>
+</section>
+
+<section class="join">
+<div class="container">
+<div class="tag">DON'T WAIT FOR TOMORROW</div>
+<h2>MAKE YOURSELF<br><span>STRONGER.</span></h2>
+<p>Start your fitness journey with GALAXY GYM today!</p>
+<a href="tel:07007935964" class="btn">CALL US NOW</a>
+</div>
+</section>
+
+<section class="review">
+<div class="container">
+<div class="section-title">
+<small>WHAT PEOPLE SAY</small>
+<h2>OUR <span>REVIEWS</span></h2>
+</div>
+<div class="review-card">
+<div class="stars">★★★★★</div>
+<h3>4.9 / 5</h3>
+<p>Rated 4.9 out of 5 based on 103 Google reviews.</p>
+<p>Join our fitness community and start working towards your goals.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=GALAXY+GYM+Mishra+Bazar+Ghazipur" class="btn" target="_blank">VIEW GOOGLE REVIEWS</a>
+</div>
+</div>
+</section>
+
+<section id="hours">
+<div class="container">
+<div class="section-title">
+<small>PLAN YOUR WORKOUT</small>
+<h2>GYM <span>TIMINGS</span></h2>
+</div>
+<div class="hours-grid">
+<div class="hours">
+<h3>WEEKLY SCHEDULE</h3>
+<div class="day"><span>Monday</span><span>5–10 AM<br>4–10 PM</span></div>
+<div class="day"><span>Tuesday</span><span>5–10 AM<br>4–10 PM</span></div>
+<div class="day"><span>Wednesday</span><span>5–10 AM<br>4–10 PM</span></div>
+<div class="day"><span>Thursday</span><span>5–10 AM<br>4–10 PM</span></div>
+<div class="day"><span>Friday</span><span>5–10 AM<br>4–10 PM</span></div>
+<div class="day"><span>Saturday</span><span>5–10 AM<br>4–10 PM</span></div>
+<div class="day"><span>Sunday</span><span style="color:#f55">CLOSED</span></div>
+</div>
+<div class="hours">
+<h3>FIND OUR GYM</h3>
+<p style="color:#aaa;font-size:13px;line-height:2;margin-bottom:25px">Mishra Bazar, Lal Darwaja,<br>Ghazipur, Uttar Pradesh 233001</p>
+<iframe class="map" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=GALAXY%20GYM%20Mishra%20Bazar%20Lal%20Darwaja%20Ghazipur%20Uttar%20Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+<a class="btn" style="margin-top:20px" href="https://www.google.com/maps/search/?api=1&query=GALAXY+GYM+Mishra+Bazar+Ghazipur" target="_blank">GET DIRECTIONS</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container contact-info">
+<div class="tag">LET'S GET STARTED</div>
+<h2 class="section-title" style="margin-bottom:15px">CONTACT <span style="color:var(--yellow)">GALAXY GYM</span></h2>
+<p>Mishra Bazar, Lal Darwaja, Ghazipur, Uttar Pradesh 233001</p>
+<p>Phone: 070079 35964</p>
+<a href="tel:07007935964" class="btn">CALL GALAXY GYM</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<a href="#" class="logo">GALAXY GYM.</a>
+<p>BUILD YOUR BODY. BUILD YOUR LEGACY.</p>
+<p>© 2026 GALAXY GYM. All Rights Reserved.</p>
+<p>Ghazipur, Uttar Pradesh</p>
+</div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917007935964" target="_blank">WHATSAPP US</a>
+
+</body>
+</html>
